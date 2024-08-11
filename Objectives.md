@@ -25,7 +25,7 @@ To deliver a concept-level analysis of credit card fraud using a sample dataset,
 - Consolidated statistical metrics - `curl "http://localhost:5000/conso_metrics"`
 - Consolidated Transactions Fraud metrics - `curl "http://localhost:5000/stats_conso_card"`
 
-The APIs consumed by the dashboard
+## The APIs consumed by the dashboard
 - Consolidated Transactions Fraud metrics - `curl "http://localhost:5000/stats_conso_card"`
 - Consolidated statistical metrics - `curl "http://localhost:5000/conso_metrics"`
 - Fraud by date - `curl "http://localhost:5000/fraud_by_date"`
