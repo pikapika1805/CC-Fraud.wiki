@@ -2,8 +2,7 @@
 
 | Content   | Types of DV  | Sample Attachment   | Explanation|
 |------------|------------|------------|------------|
-| Fraud Metrics| Cards  | 
-![image](https://github.com/user-attachments/assets/ffc47d58-ebba-4b40-8e5e-54b8ad7a95c3)
+| Fraud Metrics| Cards  | ![image](https://github.com/user-attachments/assets/ffc47d58-ebba-4b40-8e5e-54b8ad7a95c3)
  | - These cards provides insights of the dataset transactions and fraud statistics. Based on the dataset, the fraud percentage is top ad 12.39%|
 | Fraud transactions by Date| Double Line Chart | | - The double line charts provide insights of fraud transactions count and amount by transaction date. One key point is at the highest fraud transaction is on ... and create losses about $9000. One use cases if we have real-time dataset is, if sudden spike occur, an investigation should be assign for it, where it could be a false report or if the fraud does happened, the causes of it shall be investigated. |
 | Consolidated Dataset Metrics| Table |  | This table shows a consolidated metrics of some of the dataset parameters. For example, there's high proportion of fraud occur accross the merchant and cities. However, these metrics will provide accurate insight if it is consumed by daily basis or more limited time range basis rather than overall |
