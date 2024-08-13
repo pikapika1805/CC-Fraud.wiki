@@ -12,5 +12,5 @@
 
 | Other Elements | API used | Unit Test Function | Unit Test Description |                                                                                                      
 |-----|----|----|----|
-|Logic credentials|`/login \ -H "Content-Type: application/json" \ -d '{"username": "afikah_syafika", "password": "we$urvived"}'`| `test_login_success`, `test_login_missing_username`, `test_login_missing_password`, `test_login_invalid_credentials`| Test logic credentials, missing username and password and invalid credentials |
+|<img width="435" alt="image" src="https://github.com/user-attachments/assets/4ee7b481-6b40-4644-b22b-62719296cf28">|`/login \ -H "Content-Type: application/json" \ -d '{"username": "afikah_syafika", "password": "we$urvived"}'`| `test_login_success`, `test_login_missing_username`, `test_login_missing_password`, `test_login_invalid_credentials`| Test logic credentials, missing username and password and invalid credentials |
 | Source Dataset Orchestration |`data'`|`test_get_data`| Test whether the dataset can be returned through the api|
