@@ -7,8 +7,5 @@
 |<img width="718" alt="image" src="https://github.com/user-attachments/assets/0a161a55-8d95-45d1-9368-0b818f991565">|`/conso_metrics`| `test_get_conso_metrics`| Test expected values from API entries |
 |<img width="718" alt="image" src="https://github.com/user-attachments/assets/33e95b75-1634-45d6-9cec-0a1789e8a0e2">|`/job_cardholder_fraud`| `test_get_cardholder_job_fraud`| Test expected values from API entries |
 |<img width="712" alt="image" src="https://github.com/user-attachments/assets/fa63454a-d148-40cb-913f-5fed49397441">|`/cardholder_city_fraud`| `test_get_cardholder_city_fraud`| Test expected values from API entries |
-|<img width="716" alt="image" src="https://github.com/user-attachments/assets/0df15d87-19ed-472e-9e45-102f9a8511a4">
-|`/geo_cardholder_fraud`| `test_get_fraud_by_date`| Test expected values from API entries |
-|
-<img width="718" alt="image" src="https://github.com/user-attachments/assets/b5c8b4a6-4cfc-4d32-b438-0ac7a6817f86">
-|`/age_cardholder_fraud`| `get_cardholder_city_both`| Test expected values from API entries |
+|<img width="716" alt="image" src="https://github.com/user-attachments/assets/0df15d87-19ed-472e-9e45-102f9a8511a4"> |`/geo_cardholder_fraud`| `test_get_fraud_by_date`| Test expected values from API entries |
+|<img width="718" alt="image" src="https://github.com/user-attachments/assets/b5c8b4a6-4cfc-4d32-b438-0ac7a6817f86">|`/age_cardholder_fraud`| `get_cardholder_city_both`| Test expected values from API entries |
