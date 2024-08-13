@@ -12,6 +12,7 @@ To deliver a concept-level analysis of credit card fraud using a sample dataset,
 - Consolidated statistical metrics - `curl "http://localhost:5000/conso_metrics"`
 - Fraud by date - `curl "http://localhost:5000/fraud_by_date"`
 - City Cardholder (fraud) - `curl "http://localhost:5000/cardholder_city_fraud"`
+- Job Cardholder (fraud) - `curl "http://localhost:5000/job_cardholder_fraud"`
 - Age cardholder (fraud) - `curl "http://localhost:5000/age_cardholder_fraud"`
 - Geo Cardholder (fraud) - ` curl "http://localhost:5000/geo_cardholder_fraud"`
 - User Logic - `curl -X POST http://localhost:5000/login \
