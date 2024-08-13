@@ -1,6 +1,6 @@
 ## Full architecture
 
-![archi drawio (2)](https://github.com/user-attachments/assets/19e26e1b-6978-4b0c-b359-87b5691f521c)
+![archi drawio (5)](https://github.com/user-attachments/assets/d65cd1c5-2345-445b-b75e-369a5ed9eb8b)
 
 
 
