@@ -9,3 +9,8 @@
 |<img width="712" alt="image" src="https://github.com/user-attachments/assets/fa63454a-d148-40cb-913f-5fed49397441">|`/cardholder_city_fraud`| `test_get_cardholder_city_fraud`| Test expected values from API entries |
 |<img width="716" alt="image" src="https://github.com/user-attachments/assets/0df15d87-19ed-472e-9e45-102f9a8511a4"> |`/geo_cardholder_fraud`| `test_get_fraud_by_date`| Test expected values from API entries |
 |<img width="718" alt="image" src="https://github.com/user-attachments/assets/b5c8b4a6-4cfc-4d32-b438-0ac7a6817f86">|`/age_cardholder_fraud`| `get_cardholder_city_both`| Test expected values from API entries |
+
+| Other Elements | API used | Unit Test Function | Unit Test Description |                                                                                                      
+|-----|----|----|----|
+|Logic credentials|`/login \ -H "Content-Type: application/json" \ -d '{"username": "afikah_syafika", "password": "we$urvived"}'`| `test_login_success`, `test_login_missing_username`, `test_login_missing_password`, `test_login_invalid_credentials`| Test logic credentials, missing username and password and invalid credentials |
+| Source Dataset Orchestration |`data'`|`test_get_data`| Test whether the dataset can be returned through the api|
