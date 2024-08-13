@@ -1,4 +1,4 @@
-## Lists of Charts [WIP]
+## Lists of Charts
 
 | Content   | Types of DV  | Sample Attachment   | Explanation|
 |------------|------------|------------|------------|
@@ -9,3 +9,9 @@
 | Fraud Transactions Count and Amount by Jobs| Double Bar Chart | ![image](https://github.com/user-attachments/assets/8034cb27-f2fc-427d-9673-d9f702c3eace)| This charts shows the fraud transactions amount and count by jobs. From here, the highest job group that become the fraud victim is contractor. A precautions measure can be exposed to this job group to lessen their risk to become a fraud victim. Also, few related takeways is the HR, system analyst and town planner. Although, they have lesser fraud cases but the amount of them loses is big. It shows that these people on this job group do have money and it bad days where they become a victim they losses lots.|
 | Fraud Transactions Count by Age| Bar Chart | ![image](https://github.com/user-attachments/assets/77cc4553-060b-49fb-92f5-4cd26a96782e)| This chart shows the fraud transactions count by age. If you can see her, the 30's and 50's people are the highest. Well, the lifestyle of this age group of people might make them vulnerable as easy victim making them a target. The 30's people are busy buzzling with family and works make them less attentive to their environment making them one of the victim. Hence, this is the opportunity for the digital wallet services to marketed a campaign that address these age group lifestyle to move from physical card to digital payments.|
 | Fraud Cardholder Geo Mapping | Geo Charts | ![image](https://github.com/user-attachments/assets/731e0180-12b4-427b-9a83-ebbb5c06da39)| This geo charts shows the fraud victim tabulation. If we zoom into more clusters occurrence, this could indicate that their neighbor have an active criminal activities. Hence local authority with communities must tackle this issue together to provide more safe and livable environment to the people.|
+
+## Other Dashboard Features
+| Featurs   | Sample Attachment   | Explanation|
+|------------|-------------|------------|
+| Login | ![image](https://github.com/user-attachments/assets/da911026-3809-429c-a82b-e082a91c35a7)| - To provide user authentication as part of security enhancement|
+| Light/ Dark Mode | <img width="168" alt="image" src="https://github.com/user-attachments/assets/12757d75-4754-498d-b7f1-9f8580b1d668">| - To provide user options to enjoy the dashboard based on their eye preference|
